@@ -1,0 +1,64 @@
+fellowship_testimonials.display_form:
+  path: /internship-experiences
+  defaults:
+    _title: 'Intership Experiences'
+    _form: '\Drupal\fellowship_testimonials\Form\FellowshipTestimonialsDisplayForm'
+  requirements:
+    _permission: 'view fellowship_testimonials'
+  options:
+    no_cache: TRUE
+fellowship_testimonials.display_year_wise:
+  path: /internship-experiences/year-wise
+  defaults:
+    _title: 'Testimonials by FOSSEE internship-experiences year wise'
+    _controller: '\Drupal\fellowship_testimonials\Controller\DefaultController::fellowship_testimonials_display_year_wise'
+  requirements:
+    _permission: 'view fellowship_testimonials'
+fellowship_testimonials.add_all:
+  path: /internship-experiences/add
+  defaults:
+    _title: 'Add internship-experiences'
+    _form: '\Drupal\fellowship_testimonials\Form\FellowshipTestimonialsAddForm'
+  requirements:
+    _permission: 'manage fellowship_testimonials'
+fellowship_testimonials.edit_experience:
+  path: /internship-experiences/edit/{id}
+  defaults:
+    _title: 'Edit internship experiences'
+    _form: '\Drupal\fellowship_testimonials\Form\FellowshipTestimonialsEditForm'
+  requirements:
+    _permission: 'manage fellowship_testimonials'
+fellowship_testimonials.admin_view:
+  path: /internship-experiences/admin-view
+  defaults:
+    _title: 'Administer internship experiences'
+    _controller: '\Drupal\fellowship_testimonials\Controller\DefaultController::fellowship_testimonials_admin_view_all'
+  requirements:
+    _permission: 'manage fellowship_testimonials'
+fellowship_testimonials.delete_all:
+  path: /internship-experiences/delete
+  defaults:
+    _title: 'Delete internship-experiences'
+  requirements:
+    _permission: 'manage fellowship_testimonials'
+# fellowship_testimonials.animation_hackathon_vle_registration:
+#   path: /animation-hackathon/vle-registration
+#   defaults:
+#     _title: 'All India 2D Animation Hackathon registration'
+#     _controller: '\Drupal\fellowship_testimonials\Controller\DefaultController::animation_hackathon_vle_registration'
+#   requirements:
+#     _permission: 'Animation Hackathon registration'
+# # fellowship_testimonials.view_animation_hackathon_vle_registrations:
+# #   path: /animation-hackathon/view/registrations
+# #   defaults:
+# #     _title: 'All India 2D Animation Hackathon Registered particpants'
+# #     _controller: '\Drupal\fellowship_testimonials\Controller\DefaultController::view_animation_hackathon_vle_registrations'
+# #   requirements:
+# #     _permission: 'Manage Animation Hackathon registration'
+# # fellowship_testimonials.download_registration_details:
+# #   path: /animation-hackathon/view/registrations/download
+# #   defaults:
+# #     _title: 'All India 2D Animation Hackathon Registered particpants'
+# #     _controller: '\Drupal\fellowship_testimonials\Controller\DefaultController::download_registration_details'
+# #   requirements:
+# #     _permission: 'Manage Animation Hackathon registration'

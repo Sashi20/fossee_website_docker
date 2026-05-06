@@ -1,0 +1,6 @@
+name: Testimonials
+description: 'To manage and display testimonials'
+core_version_requirement: ^9 || ^10 || ^11
+package: IITB
+type: module
+dependencies: {  }

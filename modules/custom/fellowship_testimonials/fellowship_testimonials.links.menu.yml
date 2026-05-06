@@ -1,0 +1,8 @@
+fellowship_testimonials.display_form:
+  route_name: fellowship_testimonials.display_form
+  title: 'Intership Experiences'
+fellowship_testimonials.add_all:
+  route_name: fellowship_testimonials.add_all
+  title: 'Add internship-experiences'
+  parent: fellowship_testimonials.display_form
+

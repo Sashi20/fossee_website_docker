@@ -1,0 +1,12 @@
+'view fellowship_testimonials':
+  title: 'view fellowship_testimonials'
+  'restrict access': true
+'manage fellowship_testimonials':
+  title: 'manage fellowship_testimonials'
+  'restrict access': true
+'Animation Hackathon registration':
+  title: 'Animation Hackathon registration'
+  'restrict access': true
+'Manage Animation Hackathon registration':
+  title: 'Manage Animation Hackathon registration'
+  'restrict access': true

@@ -1,0 +1,129 @@
+{
+    "name": "drupal/legacy-project",
+    "description": "Project template for Drupal projects with composer following drupal/drupal layout",
+    "type": "project",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://www.drupal.org/project/drupal",
+    "support": {
+        "docs": "https://www.drupal.org/docs/user_guide/en/index.html",
+        "chat": "https://www.drupal.org/node/314178"
+    },
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://packages.drupal.org/8"
+        }
+    ],
+    "require": {
+        "composer/installers": "^2.0",
+        "drupal/blazy": "^3.0",
+        "drupal/bootstrap": "^3.40",
+        "drupal/bootstrap_layout_builder": "^2.2",
+        "drupal/ckeditor5_icons": "^1.2",
+        "drupal/ckeditor5_plugin_pack": "^1.4",
+        "drupal/ckeditor_accordion": "^2.3",
+        "drupal/ckeditor_bootstrap_tabs": "^2.3",
+        "drupal/ckeditor_bs_grid": "^2.0",
+        "drupal/ckeditor_layouts": "^2.1",
+        "drupal/core-composer-scaffold": "^11.0",
+        "drupal/core-project-message": "^11.0",
+        "drupal/core-recommended": "^11.0",
+        "drupal/core-vendor-hardening": "^11.0",
+        "drupal/field_group": "^4.0",
+        "drupal/insert_view": "^3.0",
+        "drupal/jquery_ui": "^1.8",
+        "drupal/jquery_ui_slider": "^2.1",
+        "drupal/layout_builder_sections_config": "^1.0",
+        "drupal/layout_library": "^1.0@beta",
+        "drupal/libraries": "^4.1",
+        "drupal/linkit": "^7.0",
+        "drupal/migrate_tools": "^6.1",
+        "drupal/n1ed": "^2.80",
+        "drupal/quicktabs": "^4.1",
+        "drupal/responsive_slideshow": "^3.0",
+        "drupal/slick": "^3.0",
+        "drupal/slick_views": "^3.0",
+        "drupal/splide": "^2.0",
+        "drupal/vertical_tabs_config": "^2.1",
+        "drupal/video_embed_field": "^3.0",
+        "drupal/views_bootstrap": "^5.4",
+        "drupal/views_migration": "^1.2",
+        "drupal/views_slideshow": "^5.0",
+        "drupal/xmlsitemap": "^2.0",
+        "drush/drush": "*"
+    },
+    "conflict": {
+        "drupal/drupal": "*"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "allow-plugins": {
+            "composer/installers": true,
+            "drupal/core-composer-scaffold": true,
+            "drupal/core-project-message": true,
+            "drupal/core-vendor-hardening": true,
+            "phpstan/extension-installer": true,
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "php-http/discovery": true
+        },
+        "sort-packages": true
+    },
+    "extra": {
+        "drupal-scaffold": {
+            "locations": {
+                "web-root": "./"
+            }
+        },
+        "installer-paths": {
+            "core": [
+                "type:drupal-core"
+            ],
+            "libraries/{$name}": [
+                "type:drupal-library"
+            ],
+            "modules/contrib/{$name}": [
+                "type:drupal-module"
+            ],
+            "profiles/contrib/{$name}": [
+                "type:drupal-profile"
+            ],
+            "themes/contrib/{$name}": [
+                "type:drupal-theme"
+            ],
+            "drush/Commands/contrib/{$name}": [
+                "type:drupal-drush"
+            ],
+            "modules/custom/{$name}": [
+                "type:drupal-custom-module"
+            ],
+            "profiles/custom/{$name}": [
+                "type:drupal-custom-profile"
+            ],
+            "themes/custom/{$name}": [
+                "type:drupal-custom-theme"
+            ]
+        },
+        "drupal-core-project-message": {
+            "include-keys": [
+                "homepage",
+                "support"
+            ],
+            "post-create-project-cmd-message": [
+                "<bg=blue;fg=white>                                                         </>",
+                "<bg=blue;fg=white>  Congratulations, you’ve installed the Drupal codebase  </>",
+                "<bg=blue;fg=white>  from the drupal/legacy-project template!               </>",
+                "<bg=blue;fg=white>                                                         </>",
+                "",
+                "<bg=yellow;fg=black>Next steps</>:",
+                "  * Install the site: https://www.drupal.org/docs/installing-drupal",
+                "  * Read the user guide: https://www.drupal.org/docs/user_guide/en/index.html",
+                "  * Get support: https://www.drupal.org/support",
+                "  * Get involved with the Drupal community:",
+                "      https://www.drupal.org/getting-involved",
+                "  * Remove the plugin that prints this message:",
+                "      composer remove drupal/core-project-message"
+            ]
+        }
+    }
+}

@@ -1,0 +1,4 @@
+name = Testimonials
+description = To manage and display testimonials
+core = 7.x
+package = IITB
